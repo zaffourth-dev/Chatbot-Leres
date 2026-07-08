@@ -1,0 +1,33 @@
+{
+    "program_name": "Kartu Indonesia Pintar Kuliah (KIP Kuliah) Merdeka",
+    "description": "Program bantuan biaya pendidikan dari pemerintah bagi lulusan SMA/SMK/sederajat yang memiliki potensi akademik baik tetapi memiliki keterbatasan ekonomi untuk melanjutkan kuliah di Perguruan Tinggi Negeri (PTN) maupun Perguruan Tinggi Swasta (PTS).",
+    "benefits": {
+        "tuition_fee": "Bebas biaya pendaftaran seleksi masuk perguruan tinggi dan bebas biaya kuliah yang dibayarkan langsung ke perguruan tinggi sesuai akreditasi prodi (Prodi A: s.d Rp 12 juta/semester, Prodi B: s.d Rp 4 juta/semester, Prodi C: s.d Rp 2,4 juta/semester).",
+        "living_allowance": "Bantuan biaya hidup bulanan yang dibagi menjadi 5 klaster wilayah: Klaster 1: Rp 800.000, Klaster 2: Rp 950.000, Klaster 3: Rp 1.100.000, Klaster 4: Rp 1.250.000, Klaster 5: Rp 1.400.000 per bulan."
+    },
+    "eligibility_criteria": [
+        "Lulusan SMA/SMK/MA/Sederajat yang lulus pada tahun berjalan atau maksimal 2 tahun sebelumnya.",
+        "Lulus seleksi penerimaan mahasiswa baru melalui jalur masuk PTN atau PTS pada prodi yang telah terakreditasi.",
+        "Memiliki potensi akademik baik tetapi memiliki keterbatasan ekonomi yang didukung bukti dokumen yang sah.",
+        "Memenuhi salah satu syarat ekonomi: Memiliki kartu KIP Sekolah, terdaftar di DTKS Kemensos, masuk dalam kelompok masyarakat miskin desil 1-3 P3KE, atau memiliki Surat Keterangan Tidak Mampu (SKTM) dengan pendapatan kotor gabungan orang tua maks Rp 4.000.000 per bulan atau jika dibagi jumlah anggota keluarga maks Rp 750.000 per orang."
+    ],
+    "required_documents": [
+        "Kartu Keluarga (KK) dan KTP Calon Mahasiswa",
+        "KTP Orang Tua/Wali",
+        "Bukti KIP Sekolah atau Kartu Keluarga Sejahtera (KKS) jika ada",
+        "Bukti Terdaftar di DTKS atau SKTM resmi dari Kelurahan/Desa",
+        "Slip gaji/surat keterangan penghasilan orang tua dari kelurahan",
+        "Foto rumah tampak depan, tampak dalam, dan foto keluarga bersama di dalam rumah",
+        "Sertifikat prestasi akademik atau non-akademik (jika ada)"
+    ],
+    "registration_steps": [
+        "Calon mahasiswa mendaftar secara mandiri di web Sistem KIP Kuliah (kip-kuliah.kemdikbud.go.id) atau aplikasi KIP Kuliah mobile.",
+        "Masukkan NIK, NISN, NPSN, dan alamat email aktif.",
+        "Sistem akan melakukan validasi NIK di Dukcapil, NISN/NPSN di Dapodik Kemendikbudristek, dan kelayakan ekonomi di DTKS.",
+        "Jika validasi berhasil, sistem akan mengirimkan Nomor Pendaftaran dan Kode Akses ke email pendaftar.",
+        "Pendaftar menyelesaikan pengisian berkas di web KIP Kuliah (data keluarga, rumah, ekonomi, prestasi, rencana tinggal).",
+        "Pendaftar memilih jalur seleksi masuk perguruan tinggi (SNBP, UTBK-SNBT, atau Mandiri).",
+        "Setelah diterima di Perguruan Tinggi, lakukan verifikasi data fisik di kampus sebelum ditetapkan sebagai penerima KIP Kuliah oleh Puslapdik Kemendikbudristek."
+    ],
+    "official_link": "https://kip-kuliah.kemdikbud.go.id/"
+}

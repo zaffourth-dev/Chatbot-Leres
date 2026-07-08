@@ -1,0 +1,9 @@
+id,program_name,description,recipient_criteria,benefit_amount,requirements,registration_flow,official_link
+BPNT_001,Bantuan Pangan Non-Tunai (BPNT) / Program Kartu Sembako,Bantuan sosial pangan yang diberikan kepada Keluarga Penerima Manfaat (KPM) untuk memenuhi sebagian kebutuhan pangan pokok sehari-hari dengan gizi seimbang.,Keluarga miskin dan orang tidak mampu yang masuk dalam desil terbawah DTKS dan bukan PNS/TNI/Polri/BUMN/BUMD.,"Rp 200.000 per bulan (total Rp 2.400.000 per tahun), disalurkan lewat KKS (Kartu Keluarga Sejahtera) untuk dibelanjakan bahan pangan pokok (beras, telur, karbohidrat, protein hewani, dll).","1. Warga Negara Indonesia (WNI).
+2. Terdaftar aktif di DTKS Kemensos.
+3. Memiliki Kartu Keluarga Sejahtera (KKS).
+4. NIK padan dengan Dukcapil.","1. Warga mendaftarkan diri secara offline ke Desa/Kelurahan dengan membawa KK dan KTP.
+2. Usulan diverifikasi melalui Musyawarah Kelurahan (Muskel).
+3. Data diunggah ke aplikasi SIKS-NG oleh operator desa untuk dikirim ke Dinas Sosial.
+4. Kementerian Sosial menetapkan KPM BPNT berdasarkan kuota daerah.
+5. Kartu KKS diterbitkan oleh Bank Himbara penyalur.",https://cekbansos.kemensos.go.id/

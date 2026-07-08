@@ -1,0 +1,34 @@
+{
+    "program_name": "Program Kartu Prakerja",
+    "description": "Program pengembangan kompetensi kerja dan kewirausahaan yang ditujukan untuk pencari kerja, pekerja yang terkena PHK, atau pekerja yang membutuhkan peningkatan kompetensi, termasuk pelaku usaha mikro dan kecil.",
+    "benefits": {
+        "training_allowance": "Saldo pelatihan sebesar Rp 3.500.000 (tidak bisa dicairkan tunai, khusus untuk membeli kelas pelatihan di platform mitra seperti Tokopedia, Bukalapak, Pintar, Karier.mu, dll).",
+        "incentive_post_training": "Insentif pasca pelatihan sebesar Rp 600.000 (diberikan 1 kali setelah menyelesaikan pelatihan pertama dan memberi ulasan).",
+        "incentive_survey": "Insentif pengisian survei evaluasi sebesar Rp 100.000 (Rp 50.000 per survei, maksimal 2 kali)."
+    },
+    "eligibility_criteria": [
+        "Warga Negara Indonesia (WNI) berusia minimal 18 tahun dan maksimal 64 tahun.",
+        "Tidak sedang menempuh pendidikan formal (sekolah atau kuliah).",
+        "Pencari kerja, pekerja yang terkena PHK, pekerja yang dirumahkan, buruh harian lepas, atau pelaku usaha mikro & kecil.",
+        "Bukan merupakan pejabat negara, pimpinan/anggota DPRD, ASN, prajurit TNI, anggota Polri, kepala desa/perangkat desa, direksi/komisaris/dewan pengawas BUMN/BUMD.",
+        "Maksimal 2 NIK dalam 1 Kartu Keluarga (KK) yang diperbolehkan menjadi penerima Kartu Prakerja."
+    ],
+    "required_documents": [
+        "e-KTP (KTP Elektronik)",
+        "Kartu Keluarga (KK) terbaru",
+        "Nomor Handphone aktif yang terdaftar atas nama sendiri untuk e-wallet/rekening",
+        "Akun e-wallet aktif (OVO, LinkAja, GoPay, Dana) atau rekening bank (BNI, BCA) untuk penyaluran insentif"
+    ],
+    "registration_steps": [
+        "Buat akun di situs resmi www.prakerja.go.id menggunakan email dan password.",
+        "Lakukan verifikasi KTP, nomor KK, dan tanggal lahir.",
+        "Lengkapi data diri (alamat, nama ibu kandung, pendidikan terakhir, dll) dan unggah foto KTP fisik dengan jelas.",
+        "Lakukan verifikasi wajah dengan memindai wajah via kamera smartphone/PC.",
+        "Verifikasi nomor handphone melalui kode OTP yang dikirimkan lewat SMS.",
+        "Isi pernyataan pendaftar mengenai kondisi pekerjaan saat ini.",
+        "Ikuti Tes Kemampuan Dasar (TKD) / Tes Motivasi dan Kemampuan Dasar secara online.",
+        "Klik tombol 'Gabung Gelombang' pada gelombang pendaftaran yang sedang dibuka di dashboard.",
+        "Tunggu pengumuman kelolosan di dashboard Prakerja atau via SMS/Email."
+    ],
+    "official_link": "https://www.prakerja.go.id/"
+}

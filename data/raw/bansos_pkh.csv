@@ -1,0 +1,30 @@
+id,program_name,category,target_recipient,assistance_amount,requirements,registration_flow,official_link
+PKH_001,Program Keluarga Harapan (PKH) - Ibu Hamil/Menyusui,Kesehatan,Ibu hamil atau menyusui dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 3.000.000 per tahun (disalurkan dalam 4 tahap: Rp 750.000 per tahap).,Terdaftar di DTKS (Data Terpadu Kesejahteraan Sosial); Memiliki KTP dan KK; Memeriksakan kesehatan di faskes secara rutin.,"1. Daftarkan diri ke Desa/Kelurahan setempat membawa KTP dan KK.
+2. Desa/Kelurahan melakukan musyawarah (Muskel) untuk memvalidasi data.
+3. Data diusulkan ke Bupati/Walikota melalui Camat.
+4. Kementerian Sosial melakukan verifikasi dan menetapkan sebagai KPM (Keluarga Penerima Manfaat).
+5. Cek status di cekbansos.kemensos.go.id.",https://cekbansos.kemensos.go.id/
+PKH_002,Program Keluarga Harapan (PKH) - Anak Usia Dini (0-6 tahun),Kesehatan,Anak usia 0 sampai 6 tahun dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 3.000.000 per tahun (disalurkan dalam 4 tahap: Rp 750.000 per tahap).,"Terdaftar di DTKS; Memiliki KIA (Kartu Identitas Anak) / Akta Kelahiran; Rutin melakukan penimbangan, imunisasi, dan pemantauan tumbuh kembang di Posyandu/Puskesmas.","1. Laporkan data anak ke operator DTKS di Kelurahan/Desa.
+2. Pastikan NIK anak sudah padan dengan Dukcapil.
+3. Kementerian Sosial melakukan verifikasi kelayakan komponen kesehatan anak.
+4. Bantuan disalurkan melalui rekening KKS (Kartu Keluarga Sejahtera) Himbara.",https://cekbansos.kemensos.go.id/
+PKH_003,Program Keluarga Harapan (PKH) - Anak Sekolah SD,Pendidikan,Anak usia sekolah SD/Sederajat dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 900.000 per tahun (disalurkan dalam 4 tahap: Rp 225.000 per tahap).,Terdaftar di DTKS; Memiliki KTP orang tua dan KK; Terdaftar aktif di sekolah dasar (SD/MI/Paket A) dan memiliki NISN; Tingkat kehadiran sekolah minimal 85%.,"1. Daftarkan NIK anak sekolah ke DTKS melalui Kelurahan.
+2. Pihak sekolah menginput data siswa ke Dapodik.
+3. Kementerian Sosial menyinkronkan data Dapodik dengan DTKS.
+4. Penetapan penerima bantuan PKH komponen pendidikan SD.",https://cekbansos.kemensos.go.id/
+PKH_004,Program Keluarga Harapan (PKH) - Anak Sekolah SMP,Pendidikan,Anak usia sekolah SMP/Sederajat dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 1.500.000 per tahun (disalurkan dalam 4 tahap: Rp 375.000 per tahap).,Terdaftar di DTKS; Terdaftar aktif di sekolah menengah pertama (SMP/MTs/Paket B) dan memiliki NISN; Kehadiran di kelas minimal 85%.,"1. Daftarkan NIK anak ke DTKS di tingkat Desa/Kelurahan.
+2. Sinkronisasi data Dapodik sekolah dengan DTKS Kementerian Sosial.
+3. Verifikasi kelayakan oleh Pendamping PKH setempat.
+4. Pencairan dana melalui KKS Bank Himbara.",https://cekbansos.kemensos.go.id/
+PKH_005,Program Keluarga Harapan (PKH) - Anak Sekolah SMA,Pendidikan,Anak usia sekolah SMA/Sederajat dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 2.000.000 per tahun (disalurkan dalam 4 tahap: Rp 500.000 per tahap).,Terdaftar di DTKS; Terdaftar aktif di sekolah menengah atas (SMA/MA/SMK/Paket C) dan memiliki NISN; Kehadiran di kelas minimal 85%.,"1. Pengusulan data anak melalui aplikasi Cek Bansos atau ke Kantor Kelurahan.
+2. Sinkronisasi Dapodik Kemendikbudristek dengan DTKS Kemensos.
+3. Verifikasi lapangan oleh pendamping sosial.
+4. Penyaluran bantuan nontunai.",https://cekbansos.kemensos.go.id/
+PKH_006,Program Keluarga Harapan (PKH) - Penyandang Disabilitas Berat,Sosial,Penyandang disabilitas fisik/mental berat dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 2.400.000 per tahun (disalurkan dalam 4 tahap: Rp 600.000 per tahap).,Terdaftar di DTKS; Memiliki KTP dan KK; Mengalami keterbatasan fisik/intelektual/mental/sensorik dalam jangka waktu lama dan tidak dapat melakukan kegiatan sehari-hari tanpa bantuan orang lain.,"1. Pengusulan melalui Musyawarah Desa (Musdes) atau Kelurahan.
+2. Asesmen kelayakan oleh Pendamping Rehsos atau Pendamping PKH.
+3. Penginputan data ke SIKS-NG oleh operator desa.
+4. Penetapan SK Penerima oleh Kementerian Sosial.",https://cekbansos.kemensos.go.id/
+PKH_007,Program Keluarga Harapan (PKH) - Lanjut Usia (70 tahun ke atas),Sosial,Lanjut usia berumur 70 tahun ke atas dari keluarga miskin/rentan yang terdaftar di DTKS.,Rp 2.400.000 per tahun (disalurkan dalam 4 tahap: Rp 600.000 per tahap).,Terdaftar di DTKS; Berusia 70 tahun atau lebih; Memiliki KTP-el dan KK yang valid di Dukcapil; Maksimal 1 orang lanjut usia dalam 1 keluarga penerima PKH.,"1. Pengusulan lansia secara mandiri via menu Usul-Sanggah di aplikasi Cek Bansos Kemensos, atau melalui kelurahan.
+2. Pemadanan data NIK di Dukcapil.
+3. Verifikasi kelayakan oleh Dinas Sosial setempat.
+4. Penyaluran dana bansos via POS Indonesia atau Bank Penyalur.",https://cekbansos.kemensos.go.id/

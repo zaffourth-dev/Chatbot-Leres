@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# ChromaDB
+data/chroma_db/
+data/chroma/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
